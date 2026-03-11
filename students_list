@@ -1,0 +1,6 @@
+studentname = ["thembelihle","pelagia","sphiwe","fadzai","cecilia","clayton","sambulo","nkosi","lungile","thabo","maqhawe","musa","brenda","mehluli","sandi","munya","bandile","mgcini"]    
+a = input("Enter a number between 0 and 17: ")
+if int(a) < 0 or int(a) > 17:
+    print("Invalid input. Please enter a number between 0 and 17.")
+else:
+    print(studentname[int(a)])  
